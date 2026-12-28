@@ -5829,7 +5829,7 @@
   },
   "p": {
    "DDR5 16Gb (2Gx8) 4800/5600": 49.167,
-   "DDR5 16Gb (2Gx8) eTT": 29.75,
+   "DDR5 16Gb (2Gx8) eTT": 29.65,
    "DDR4 16Gb (2Gx8) 3200": 64.5,
    "DDR4 16Gb (2Gx8) eTT": 10.1,
    "DDR4 8Gb (1Gx8) 3200": 38.1,
@@ -5843,14 +5843,14 @@
    "DDR4 4Gb 256Mx16": 16.0,
    "DDR3 4Gb 256Mx16": 15.5,
    "SLC 2Gb 256MBx8": 4.588,
-   "SLC 1Gb 128MBx8": 3.335,
-   "MLC 64Gb 8GBx8": 45.333,
-   "MLC 32Gb 4GBx8": 21.283,
+   "SLC 1Gb 128MBx8": 3.323,
+   "MLC 64Gb 8GBx8": 45.326,
+   "MLC 32Gb 4GBx8": 21.317,
    "NAND 128Gb 16Gx8 MLC": 30.608,
    "NAND 64Gb  8Gx8 MLC": 23.528,
    "NAND 32Gb 4Gx8 MLC": 18.208,
-   "512Gb TLC": 9.375,
-   "256Gb TLC": 11.571,
+   "512Gb TLC": 9.236,
+   "256Gb TLC": 10.893,
    "128Gb TLC": 9.967
   },
   "cu": {
